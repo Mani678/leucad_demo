@@ -1,0 +1,21 @@
+Description,Severity,Likelihood,Location,Date
+Forklift nearly collided with storage rack,Low,Frequent,Warehouse - Loading Dock,2024-02-22 16:05:00
+Electrical shock from faulty equipment,High,Occasional,Lab Building - Room 204,2024-01-17 23:00:00
+Forklift nearly collided with storage rack,Low,Rare,Maintenance Shop,2024-01-09 19:25:00
+Gas leak detected and isolated,Critical,Frequent,Parking Lot,2024-01-05 15:25:00
+Gas leak detected and isolated,Critical,Rare,Storage Area,2024-01-15 07:38:00
+Gas leak detected and isolated,Critical,Occasional,Warehouse - Loading Dock,2024-02-27 11:43:00
+Electrical shock from faulty equipment,High,Likely,Warehouse - Loading Dock,2024-01-29 05:59:00
+Overheating machinery shut down automatically,High,Occasional,Parking Lot,2024-02-27 05:55:00
+Small fire contained in storage room,Critical,Likely,Warehouse - Loading Dock,2024-02-24 07:34:00
+Gas leak detected and isolated,High,Rare,Production Floor,2024-01-13 16:42:00
+Employee reported back strain from lifting heavy materials,High,Rare,Production Floor,2024-01-03 07:26:00
+Worker slipped on wet floor near the entrance,Low,Frequent,Warehouse - Loading Dock,2024-02-08 07:42:00
+Forklift nearly collided with storage rack,Moderate,Likely,Warehouse - Loading Dock,2024-01-18 00:48:00
+Minor cut from sharp metal edge,Critical,Frequent,Storage Area,2024-01-19 12:34:00
+Employee reported back strain from lifting heavy materials,Critical,Rare,Maintenance Shop,2024-02-27 04:14:00
+Worker slipped on wet floor near the entrance,Moderate,Frequent,Production Floor,2024-02-18 17:03:00
+Chemical spill in laboratory area requiring evacuation,Low,Frequent,Office Block A,2024-02-10 11:46:00
+Small fire contained in storage room,High,Frequent,Office Block A,2024-01-17 16:25:00
+Chemical spill in laboratory area requiring evacuation,Low,Likely,Lab Building - Room 204,2024-02-27 14:52:00
+Gas leak detected and isolated,High,Occasional,Main Building - Entrance,2024-02-13 12:38:00

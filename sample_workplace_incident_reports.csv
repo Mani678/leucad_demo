@@ -1,0 +1,16 @@
+Report_ID,Date,Time,Employee_Name,Department,Incident_Type,Location,Description,Injury_Reported,Severity_Level,Action_Taken,Reported_By,Status
+INC1001,2026-01-25,23:27,Employee_1,HR,Slip and Fall,Warehouse,Brief description of the incident and circumstances surrounding it.,No,Low,Incident investigated,Supervisor_3,Closed
+INC1002,2026-01-30,23:27,Employee_2,Production,Fire Alarm Activation,Laboratory,Brief description of the incident and circumstances surrounding it.,Yes,Low,Employee sent to clinic,Supervisor_1,Under Investigation
+INC1003,2025-11-28,23:27,Employee_3,Operations,Slip and Fall,Loading Bay,Brief description of the incident and circumstances surrounding it.,Yes,Medium,Area secured and cleaned,Supervisor_5,Open
+INC1004,2026-02-07,23:27,Employee_4,Maintenance,Equipment Malfunction,Warehouse,Brief description of the incident and circumstances surrounding it.,No,High,Area secured and cleaned,Supervisor_4,Open
+INC1005,2025-12-14,23:27,Employee_5,Maintenance,Chemical Spill,Reception Area,Brief description of the incident and circumstances surrounding it.,No,High,Spill containment procedure activated,Supervisor_3,Open
+INC1006,2026-01-13,23:27,Employee_6,Logistics,Fire Alarm Activation,Production Floor,Brief description of the incident and circumstances surrounding it.,No,Medium,Spill containment procedure activated,Supervisor_3,Open
+INC1007,2025-11-28,23:27,Employee_7,Production,Slip and Fall,Reception Area,Brief description of the incident and circumstances surrounding it.,Yes,Medium,Area secured and cleaned,Supervisor_4,Open
+INC1008,2025-11-23,23:27,Employee_8,Production,Electrical Shock,Maintenance Room,Brief description of the incident and circumstances surrounding it.,Yes,High,Incident investigated,Supervisor_4,Open
+INC1009,2026-02-11,23:27,Employee_9,Maintenance,Fire Alarm Activation,Maintenance Room,Brief description of the incident and circumstances surrounding it.,Yes,High,Equipment isolated and repaired,Supervisor_4,Closed
+INC1010,2026-02-05,23:27,Employee_10,Production,Near Miss,Warehouse,Brief description of the incident and circumstances surrounding it.,No,Medium,Equipment isolated and repaired,Supervisor_2,Closed
+INC1011,2026-01-19,23:27,Employee_11,Production,Minor Cut Injury,Parking Lot,Brief description of the incident and circumstances surrounding it.,No,Medium,Spill containment procedure activated,Supervisor_2,Open
+INC1012,2025-11-30,23:27,Employee_12,HR,Electrical Shock,Reception Area,Brief description of the incident and circumstances surrounding it.,No,High,Safety briefing conducted,Supervisor_3,Under Investigation
+INC1013,2026-01-14,23:27,Employee_13,Logistics,Overexertion Injury,Loading Bay,Brief description of the incident and circumstances surrounding it.,No,Low,Employee sent to clinic,Supervisor_1,Open
+INC1014,2026-01-18,23:27,Employee_14,Production,Chemical Spill,Parking Lot,Brief description of the incident and circumstances surrounding it.,No,Low,Incident investigated,Supervisor_2,Under Investigation
+INC1015,2026-02-07,23:27,Employee_15,HR,Fire Alarm Activation,Parking Lot,Brief description of the incident and circumstances surrounding it.,No,Low,First aid administered,Supervisor_3,Open
